@@ -3,29 +3,298 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Association de Théâtre — Collectif les illuminés</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Julien Joly — Comédien</title>
+  <meta name="description" content="Site officiel de Julien Joly, comédien basé à Paris. Formation Cours Simon, photos, extraits vidéo, CV artistique et contact.">
+  
+  <!-- Open Graph (aperçu lors du partage du lien) -->
+  <meta property="og:title" content="Julien Joly — Comédien">
+  <meta property="og:description" content="Photos, extraits vidéo, CV artistique et contact.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.julienjoly-comedien.fr">
+  <meta property="og:image" content="https://www.julienjoly-comedien.fr/images/photo-accueil.jpg">
+
+  <!-- Polices Google Fonts sobres et éditoriales -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- Navigation fixe discrète -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#accueil" class="brand">Julien Joly</a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-links">
+          <li><a href="#photos">Photos</a></li>
+          <li><a href="#videos">Vidéos</a></li>
+          <li><a href="#cv">CV</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
   <main>
-    <!-- Section Présentation -->
-    <section id="presentation" class="section">
-      <div class="container">
-        <h2>L'Association</h2>
-        <p class="lead">Le Collectif Les Illuminés est né de la rencontre de quatre comédiens sur les planches du Cours Simon. À la croisée de leurs univers et de leurs parcours respectifs réside un engagement commun : éclairer par le rire et l’absurde les travers de notre société. </p>
-        <p>Fidèle à son nom, la compagnie ausculte la démesure humaine tout en s’amusant de ses propres folies. Nous défendons une forme théâtrale éminemment spectaculaire, sensorielle et immersive, où l'humour poétique et le burlesque deviennent le miroir des dérives de notre temps.</p>
+    <!-- 1. En-tête / Carte d'identité -->
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-image">
+          <img src="images/photo-accueil.jpg" alt="Portrait de Julien Joly, comédien">
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Comédien · Paris</p>
+          <h1>Julien Joly</h1>
+          <p class="bio">
+            Diplômé des Cours Simon, je développe un jeu théâtral corporel et expressif. Disponible pour des projets scéniques et audiovisuels.
+          </p>
+
+          <dl class="specs">
+            <div>
+              <dt>Âge apparent</dt>
+              <dd>25 – 35 ans</dd>
+            </div>
+            <div>
+              <dt>Taille</dt>
+              <dd>1m70</dd>
+            </div>
+            <div>
+              <dt>Yeux / Cheveux</dt>
+              <dd>Bleus / Châtains</dd>
+            </div>
+            <div>
+              <dt>Langues</dt>
+              <dd>Français (natif), Anglais (courant)</dd>
+            </div>
+          </dl>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Me contacter</a>
+            <a href="docs/cv-artistique-julien-joly.pdf" target="_blank" download class="btn btn-secondary">Télécharger le CV (PDF)</a>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- 2. Galerie Photos -->
+    <section id="photos" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Photos</h2>
+          <!-- <p>C'est moi</p> -->
+        </div>
 
-  <footer>
+        <div class="photo-grid">
+          <figure class="photo-item">
+            <a href="images/photo-1.jpg" target="_blank" rel="noopener">
+              <img src="images/photo-1.jpg" alt="Julien Joly - Portrait face naturel" loading="lazy">
+            </a>
+            <!-- <figcaption>Portrait naturel · © Crédit Photographe</figcaption> -->
+          </figure>
+          <figure class="photo-item">
+            <a href="images/photo-2.jpg" target="_blank" rel="noopener">
+              <img src="images/photo-2.jpg" alt="Julien Joly - Portrait dramatique noir et blanc" loading="lazy">
+            </a>
+            <!-- <figcaption>Regard / Dramatique · © Crédit Photographe</figcaption> -->
+          </figure>
+          <figure class="photo-item">
+            <a href="images/photo-3.jpg" target="_blank" rel="noopener">
+              <img src="images/photo-3.jpg" alt="Julien Joly - Plan américain lumineux" loading="lazy">
+            </a>
+            <!-- <figcaption>Plan américain · © Crédit Photographe</figcaption> -->
+          </figure>
+          <figure class="photo-item">
+            <a href="images/photo-4.jpg" target="_blank" rel="noopener">
+              <img src="images/photo-4.jpg" alt="Julien Joly - Photo de scène" loading="lazy">
+            </a>
+            <!-- <figcaption>Sur scène · © Crédit Photographe</figcaption> -->
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Extraits Vidéo -->
+    <section id="videos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Extraits vidéo</h2>
+          <!-- <p>Sélection de scènes filmées et extraits de jeu.</p> -->
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-wrapper">
+              <!-- Remplace VIDEO_ID_1 par l'identifiant YouTube ou Vimeo -->
+              <iframe 
+				src="https://www.youtube.com/embed/iL6NbRnnr6w?si=tkgz1pTjPzkHLRdb" 
+				title="Bande démo" 
+				loading="lazy"
+				allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+				allowfullscreen>
+              </iframe>
+            </div>
+            <h3>Bande démo théâtre</h3>
+            <!-- <p class="video-meta">Rôle : Joly du personnage · Réalisation / Mise en scène : Joly (2026)</p> -->
+          </article>
+
+          <article class="video-card">
+            <div class="video-wrapper">
+              <iframe 
+                src="https://www.youtube.com/embed/HzQsHHBeSws?si=Rl5VRx5-QaNpuvM4"
+                title="Les fourberies de Scapin" 
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+              </iframe>
+            </div>
+            <h3>Les fourberies de Scapin - III, 2 (Molière)</h3>
+            <p class="video-meta">Rôle : Scapin · Captation 2026</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CV Artistique -->
+    <section id="cv" class="section section-alt">
+      <div class="container">
+        <div class="section-header cv-top">
+          <div>
+            <h2>Curriculum Vitae</h2>
+            <p>Parcours et formation</p>
+          </div>
+          <a href="docs/cv-artistique-julien-joly.pdf" target="_blank" download class="btn btn-secondary">Version PDF imprimable</a>
+        </div>
+
+        <div class="cv-columns">
+          <div class="cv-block">
+            <h3>Théâtre</h3>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-year">2026</span>
+                <div>
+                  <strong>Ubu Roi</strong> — <em>Alfred Jarry</em><br>
+                  <span>Théâtre El Clan Destino (Paris)</span><br>
+                  <strong>Les fourberies de Scapin</strong> — <em>Molière (extrait)</em><br>
+                  <span>Théâtre Hebertot (Paris)</span><br>
+				  <strong>Petit boulot pour vieux clown</strong> — <em>Matéi Visniec (extrait)</em><br>
+                  <span>Théâtre Hebertot (Paris)</span><br>
+                </div>
+              </li>
+              <li>
+                <span class="cv-year">2025</span>
+                <div>
+                  <strong>Les Faux British</strong> — <em>H. Lewis, J. Sayer et H. Shields (extrait)</em><br>
+                  <span>Théâtre du Gymnase (Paris)</span><br>
+                  <strong>Le juge et l’assassin</strong> — <em>Bertrand Tavernier (extrait)</em><br>
+                  <span>Théâtre du Gymnase (Paris)</span><br>
+                </div>
+              </li>
+			  <li>
+                <span class="cv-year">2023</span>
+                <div>
+                  <strong>Knock</strong> — <em>Jules Romains</em><br>
+                  <span>Auguste théâtre</span><br>
+                </div>
+				<span class="cv-year">2022</span>
+                <div>
+                  <strong>Du paillasson considéré du point de vue des hérissons</strong> — <em>Matéi Visniec</em><br>
+                  <span>Auguste théâtre</span><br>
+                </div>
+				<span class="cv-year">2019</span>
+                <div>
+                  <strong>12 hommes en colère</strong> — <em>Reginald Rose</em><br>
+                  <span>Auguste théâtre</span><br>
+                </div>
+				<span class="cv-year">2018</span>
+                <div>
+                  <strong>Art</strong> — <em>Yasmina Reza</em><br>
+                  <span>Auguste théâtre</span><br>
+                </div>
+              </li>
+            </ul>
+
+            <!-- <h3>Cinéma &amp; Audiovisuel</h3> -->
+            <!-- <ul class="cv-list"> -->
+              <!-- <li> -->
+                <!-- <span class="cv-year">2026</span> -->
+                <!-- <div> -->
+                  <!-- <strong>Titre du court-métrage</strong> — <em>Rôle</em><br> -->
+                  <!-- <span>Réalisation Julien Joly · Production indépendante</span> -->
+                <!-- </div> -->
+              <!-- </li> -->
+              <!-- <li> -->
+                <!-- <span class="cv-year">2025</span> -->
+                <!-- <div> -->
+                  <!-- <strong>Titre du projet</strong> — <em>Rôle secondaire</em><br> -->
+                  <!-- <span>Réalisation Julien Joly</span> -->
+                <!-- </div> -->
+              <!-- </li> -->
+            <!-- </ul> -->
+          </div>
+
+          <div class="cv-block">
+            <h3>Formation</h3>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-year">2023 – 2026</span>
+                <div>
+                  <strong>Cours Simon (Paris)</strong><br>
+                  <span>Cursus professionnel d'art dramatique — Classe de David Sztulman</span>
+                </div>
+              </li>
+              <li>
+                <span class="cv-year">2024</span>
+                <div>
+                  <strong>Stage au Cours Cochet-Delavène (Paris)</strong><br>
+                  <span>Travail autour d’une fable de La Fontaine et d’une scène de Ruy Blas de Victor Hugo (rôle de Don Salluste)</span>
+                </div>
+				<span class="cv-year">2023</span>
+                <div>
+                  <strong>Stage à L’Atelier Blanche Salant & Paul Weaver (Paris)</strong><br>
+                  <span>Travail autour de l’improvisation et mise en pratique de la méthode Stanislavski</span>
+                </div>
+              </li>
+            </ul>
+
+            <h3>Compétences &amp; Hobbies</h3>
+            <ul class="skills-list">
+              <li><strong>Langues :</strong> Français (maternelle), Anglais (courant), Espagnol (notions)</li>
+              <li><strong>Musique &amp; Voix :</strong> Baryton, notions de piano</li>
+              <li><strong>Sports &amp; Danse :</strong> Tennis de table, Lindy Hop &amp; Charleston, Claquettes (débutant)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <h2>Contact</h2>
+        <p>Vous voulez en savoir plus ou juste prendre un café ? Contactez-moi !</p>
+        
+        <div class="contact-details">
+          <a href="mailto:contact@julienjoly-comedien.fr" class="contact-email">contact@julienjoly-comedien.fr</a>
+          <p class="contact-phone">Téléphone : <a href="tel:+33600000000">06 49 23 12 75</a></p>
+          <p class="contact-location">Basé à Paris</p>
+        </div>
+
+        <div class="social-links">
+          <a href="https://www.instagram.com/julien__joly/" target="_blank" rel="noopener">Instagram</a>
+          <span>·</span>
+          <a href="https://youtube.com/playlist?list=PLYHKNIUKKONA&si=jZLBjB566burRwNo" target="_blank" rel="noopener">Youtube</a>
+          <!-- <span>·</span> -->
+          <!-- <a href="https://www.nawak.com" target="_blank" rel="noopener">Nawak</a> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 COLLECTIF LES ILLUMINÉS - Numéro RNA W751286229 - 31 rue du faubourg du temple 75010 Paris. Tous droits réservés.</p>
+      <p>© 2026 Julien Joly — Comédien. Tous droits réservés.</p>
     </div>
   </footer>
 
