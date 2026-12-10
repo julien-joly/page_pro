@@ -368,8 +368,8 @@ a:hover {
 .contact-email {
   display: inline-block;
   font-family: var(--font-serif);
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
-  border-bottom: 1px solid var(--text-main);
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  /* border-bottom: 1px solid var(--text-main); */
   padding-bottom: 0.2rem;
   margin-bottom: 1rem;
 }
